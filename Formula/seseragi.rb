@@ -3,24 +3,24 @@
 class Seseragi < Formula
   desc "CLI and language server for the Seseragi programming language"
   homepage "https://github.com/KentaroMorishita/seseragi"
-  version "0.62.88"
+  version "0.62.89"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.62.88/seseragi-v0.62.88-darwin-arm64.tar.gz"
-      sha256 "28adaf774c91b97c0912300e719c5704f6c4e19ba8909119802a51a970c89b28"
+      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.62.89/seseragi-v0.62.89-darwin-arm64.tar.gz"
+      sha256 "95dd5a0261a677181be30a7963fa8534fd7eed467de1c157828c8a08f476c5ed"
     end
     on_intel do
-      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.62.88/seseragi-v0.62.88-darwin-x64.tar.gz"
-      sha256 "a3332c540138a1742b9bdc8078b43137ba3e499a288efd6e8bdfcd981da5283a"
+      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.62.89/seseragi-v0.62.89-darwin-x64.tar.gz"
+      sha256 "d063025e5f945ecefd7532195895f0f95fc7d35d929868fbd39af33a667d3952"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.62.88/seseragi-v0.62.88-linux-x64.tar.gz"
-      sha256 "c371d7289e0708901879a4491eb523375ce73f583960b04a306cb72735666feb"
+      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.62.89/seseragi-v0.62.89-linux-x64.tar.gz"
+      sha256 "3a5fd18655a30ea3c8680fed480b24fac3bd2d4bd60d0bd98ea9e1d9466ca412"
     end
   end
 
