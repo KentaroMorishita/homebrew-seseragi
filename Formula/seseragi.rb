@@ -3,24 +3,24 @@
 class Seseragi < Formula
   desc "CLI and language server for the Seseragi programming language"
   homepage "https://github.com/KentaroMorishita/seseragi"
-  version "0.83.6"
+  version "0.83.10"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.83.6/seseragi-v0.83.6-darwin-arm64.tar.gz"
-      sha256 "356c7c3c835be7bae5634ae2b62a219c2f588bef5cd90c474f8bf9fba1d29b29"
+      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.83.10/seseragi-v0.83.10-darwin-arm64.tar.gz"
+      sha256 "f82aa852487aebd513c5250f9f8c529b2619d6966ecc015541272292fe09805e"
     end
     on_intel do
-      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.83.6/seseragi-v0.83.6-darwin-x64.tar.gz"
-      sha256 "88d3de17f83c4ca5a2d1f190174e2b26eb05098264624c1a8cce29ba624068b3"
+      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.83.10/seseragi-v0.83.10-darwin-x64.tar.gz"
+      sha256 "adae1ba197d6611152e1c43b147e39df61a6fbe6c9ec8326ad51e181f5753399"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.83.6/seseragi-v0.83.6-linux-x64.tar.gz"
-      sha256 "efb595207a6a0bfbcfa9e1f3fec177e2bad8366dee1fe892b88f88c36cc312ca"
+      url "https://github.com/KentaroMorishita/seseragi/releases/download/v0.83.10/seseragi-v0.83.10-linux-x64.tar.gz"
+      sha256 "5df7ad513517916656d63d9ee55f970f4279afe790804e84d049e5a77912b7ba"
     end
   end
 
@@ -28,6 +28,7 @@ class Seseragi < Formula
     bin.install "seseragi", "seseragi-lsp"
     # The license notice covers Unicode data inside the binaries.
     prefix.install "UNICODE-LICENSE" if File.exist?("UNICODE-LICENSE")
+    prefix.install "THIRD-PARTY-LICENSES" if File.exist?("THIRD-PARTY-LICENSES")
   end
 
   def caveats
